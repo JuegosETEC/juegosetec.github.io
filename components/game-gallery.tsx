@@ -18,6 +18,15 @@ type InfoGame = {
 const games: InfoGame[] = [
   // 2026
   {
+    id: "haxball",
+    thumbnail: "/2026/thumbs/haxball.gif",
+    motor: "TIC-80",
+    nombre: "Haxball",
+    estudiantes: "Cabur, Amir (5B)",
+    link: "/2026/haxball.html",
+    year: 2026,
+  },
+  {
     id: "luigis_mansion",
     thumbnail: "/2026/thumbs/luigis_mansion.gif",
     motor: "TIC-80",
