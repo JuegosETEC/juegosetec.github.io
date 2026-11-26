@@ -17,8 +17,16 @@ type InfoGame = {
 
 const games: InfoGame[] = [
   // 2026
+  {
+    id: "luigis_mansion",
+    thumbnail: "/2026/thumbs/luigis_mansion.gif",
+    motor: "TIC-80",
+    nombre: "Luigi's Mansion",
+    estudiantes: "Baraburu, Vicente (3B)",
+    link: "/2026/luigis_mansion.html",
+    year: 2026,
+  },
  {
-
     id: "amongous",
     thumbnail: "/2026/thumbs/amongous.gif",
     motor: "TIC-80",
