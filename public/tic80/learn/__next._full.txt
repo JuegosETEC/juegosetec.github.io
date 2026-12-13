@@ -1,0 +1,1351 @@
+1:"$Sreact.fragment"
+2:"/tic80/_next/static/chunks/3_g5sbo9j1bp1.js"
+3:I[28605,["$2"],"default"]
+4:I[42071,["$2"],"default"]
+9:I[23050,["$2"],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[23050,["$2"],"$c"]
+f:"MetadataBoundary"
+10:I[23050,["$2"],"$f"]
+12:I[70802,["$2"],"default",1]
+:HL["/tic80/_next/static/chunks/2kjyqpihnj15r.css","style"]
+:HL["/tic80/_next/static/media/d2098d401ba64747-s.p.07f8q-37_4hra.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+6:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",[["$","script","script-0",{"src":"/tic80/_next/static/chunks/2q6_4995l7rgo.js","async":true,"nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
+5:[["children",{"s":"learn","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","learn",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tic80/_next/static/chunks/2kjyqpihnj15r.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/tic80/_next/static/chunks/3_g5sbo9j1bp1.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","className":"bg-background","children":["$","body",null,{"className":"RMbf-W_variable font-sans antialiased","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[["$","link","0",{"rel":"stylesheet","href":"/tic80/_next/static/chunks/2kjyqpihnj15r.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7JNgVImhtGgTty9IutRwm"}
+6:C
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1a1c2c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+b:null
+11:[["$","title","0",{"children":"TIC-80 — Guía y documentación"}],["$","meta","1",{"name":"description","content":"Explora los editores de TIC-80 y consulta la documentación oficial en una página con navegación sincronizada al desplazamiento."}]]
+13:"/tic80/_next/static/chunks/2q6_4995l7rgo.js"
+14:"Tic80Documentation"
+15:I[4493,["$2","$13"],"$14"]
+16:Ta86,<table>
+<thead>
+<tr>
+<th>DISPLAY</th>
+<th>240x136 pixels, 16 colors palette.</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>INPUT</td>
+<td>4 gamepads with 8 buttons / mouse / keyboard.</td>
+</tr>
+<tr>
+<td>SPRITES</td>
+<td>256 8x8 tiles and 256 8x8 sprites.</td>
+</tr>
+<tr>
+<td>MAP</td>
+<td>240x136 cells, 1920x1088 pixels.</td>
+</tr>
+<tr>
+<td>SOUND</td>
+<td>4 channels with configurable waveforms.</td>
+</tr>
+<tr>
+<td>CODE</td>
+<td>64KB of lua, ruby, js, moon, yue, fennel, scheme, squirrel, wren, wasm, janet, python, miniscript or gravity.</td>
+</tr>
+</tbody></table>
+<h3>RAM layout (96KB)</h3>
+<table>
+<thead>
+<tr>
+<th>ADDR</th>
+<th>INFO</th>
+<th>BYTES</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00000</td>
+<td>VRAM</td>
+<td>16384</td>
+</tr>
+<tr>
+<td>04000</td>
+<td>TILES</td>
+<td>8192</td>
+</tr>
+<tr>
+<td>06000</td>
+<td>SPRITES</td>
+<td>8192</td>
+</tr>
+<tr>
+<td>08000</td>
+<td>MAP</td>
+<td>32640</td>
+</tr>
+<tr>
+<td>0FF80</td>
+<td>GAMEPADS</td>
+<td>4</td>
+</tr>
+<tr>
+<td>0FF84</td>
+<td>MOUSE</td>
+<td>4</td>
+</tr>
+<tr>
+<td>0FF88</td>
+<td>KEYBOARD</td>
+<td>4</td>
+</tr>
+<tr>
+<td>0FF8C</td>
+<td>SFX STATE</td>
+<td>16</td>
+</tr>
+<tr>
+<td>0FF9C</td>
+<td>SOUND REGISTERS</td>
+<td>72</td>
+</tr>
+<tr>
+<td>0FFE4</td>
+<td>WAVEFORMS</td>
+<td>256</td>
+</tr>
+<tr>
+<td>100E4</td>
+<td>SFX</td>
+<td>4224</td>
+</tr>
+<tr>
+<td>11164</td>
+<td>MUSIC PATTERNS</td>
+<td>11520</td>
+</tr>
+<tr>
+<td>13E64</td>
+<td>MUSIC TRACKS</td>
+<td>408</td>
+</tr>
+<tr>
+<td>13FFC</td>
+<td>MUSIC STATE</td>
+<td>4</td>
+</tr>
+<tr>
+<td>14000</td>
+<td>STEREO VOLUME</td>
+<td>4</td>
+</tr>
+<tr>
+<td>14004</td>
+<td>PERSISTENT MEMORY</td>
+<td>1024</td>
+</tr>
+<tr>
+<td>14404</td>
+<td>SPRITE FLAGS</td>
+<td>512</td>
+</tr>
+<tr>
+<td>14604</td>
+<td>FONT</td>
+<td>1016</td>
+</tr>
+<tr>
+<td>149FC</td>
+<td>FONT PARAMS</td>
+<td>8</td>
+</tr>
+<tr>
+<td>14A04</td>
+<td>ALT FONT</td>
+<td>1016</td>
+</tr>
+<tr>
+<td>14DFC</td>
+<td>ALT FONT PARAMS</td>
+<td>8</td>
+</tr>
+<tr>
+<td>14E04</td>
+<td>BUTTONS MAPPING</td>
+<td>32</td>
+</tr>
+<tr>
+<td>14E24</td>
+<td>PCM SAMPLES</td>
+<td>128</td>
+</tr>
+<tr>
+<td>14EA4</td>
+<td>** RESERVED **</td>
+<td>12636</td>
+</tr>
+</tbody></table>
+<h3>VRAM layout (16KB)</h3>
+<table>
+<thead>
+<tr>
+<th>ADDR</th>
+<th>INFO</th>
+<th>BYTES</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00000</td>
+<td>SCREEN</td>
+<td>16320</td>
+</tr>
+<tr>
+<td>03FC0</td>
+<td>PALETTE</td>
+<td>48</td>
+</tr>
+<tr>
+<td>03FF0</td>
+<td>PALETTE MAP</td>
+<td>8</td>
+</tr>
+<tr>
+<td>03FF8</td>
+<td>BORDER COLOR</td>
+<td>1</td>
+</tr>
+<tr>
+<td>03FF9</td>
+<td>SCREEN OFFSET</td>
+<td>2</td>
+</tr>
+<tr>
+<td>03FFB</td>
+<td>MOUSE CURSOR</td>
+<td>1</td>
+</tr>
+<tr>
+<td>03FFC</td>
+<td>BLIT SEGMENT</td>
+<td>1</td>
+</tr>
+<tr>
+<td>03FFD</td>
+<td>... (reserved)</td>
+<td>3</td>
+</tr>
+</tbody></table>
+8:["$","$L15",null,{"items":[{"id":"doc-welcome","title":"Welcome"},{"id":"doc-specification","title":"Specification"},{"id":"doc-console-commands","title":"Console commands"},{"id":"doc-api-functions","title":"API functions"},{"id":"doc-button-ids","title":"Button IDs"},{"id":"doc-key-ids","title":"Key IDs"},{"id":"doc-startup-options","title":"Startup options"},{"id":"doc-hotkeys","title":"Hotkeys"},{"id":"doc-terms-of-use","title":"Terms of Use"},{"id":"doc-privacy-policy","title":"Privacy Policy"},{"id":"doc-mit-license","title":"MIT License"}],"children":[["$","section","welcome",{"className":"docs-section","id":"doc-welcome","children":[["$","h2",null,{"children":"Welcome"}],["$","div",null,{"className":"v0-cms-content docs-markdown","dangerouslySetInnerHTML":{"__html":"<p>TIC-80 is a fantasy computer for making, playing and sharing tiny games.</p>\n<p>It has built-in tools for development: code, sprites, maps, sound editors and the command line, which is enough to create a mini retro game. In the end, you will get a cartridge file, which can be stored and played on the website.</p>\n<p>Also, the game can be packed into a player that works on all popular platforms and distributed as you wish. To make a retro-style game, the whole creation process takes place under some technical limitations: 240x136 pixels display, 16 color palette, 256 8x8 color sprites, 4 channel sound, etc.</p>\n"}}]]}],["$","section","specification",{"className":"docs-section","id":"doc-specification","children":[["$","h2",null,{"children":"Specification"}],["$","div",null,{"className":"v0-cms-content docs-markdown","dangerouslySetInnerHTML":{"__html":"$16"}}]]}],"$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f"]}]
+20:Te7e,<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Description</th>
+<th>Usage</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>cd</code></td>
+<td>Change directory.</td>
+<td><code> cd cd / cd ..</code></td>
+</tr>
+<tr>
+<td><code>cls</code></td>
+<td>Clear console screen.</td>
+<td><code>cls</code></td>
+</tr>
+<tr>
+<td><code>config</code></td>
+<td>Edit system configuration cartridge. Use <code>reset</code> param to reset current configuration. Use <code>default</code> to edit default cart template.</td>
+<td><code>config [reset default]</code></td>
+</tr>
+<tr>
+<td><code>del</code></td>
+<td>Delete from the filesystem.</td>
+<td><code>del </code></td>
+</tr>
+<tr>
+<td><code>demo</code></td>
+<td>Install demo carts to the current directory.</td>
+<td><code>demo</code></td>
+</tr>
+<tr>
+<td><code>dir</code></td>
+<td>Show list of local files.</td>
+<td><code>dir</code></td>
+</tr>
+<tr>
+<td><code>edit</code></td>
+<td>Open cart editors (Hotkey: ESC or F1).</td>
+<td><code>edit</code></td>
+</tr>
+<tr>
+<td><code>eval</code></td>
+<td>Run provided code within the console, useful for debugging and testing. Tips - Use trace() to log the results. Eg: eval trace(2+2) - The virtual machine should be launched first by running a cart; otherwise it will output an empty string.</td>
+<td><code>eval</code></td>
+</tr>
+<tr>
+<td><code>exit</code></td>
+<td>Exit the application (Hotkey: CTRL+Q).</td>
+<td><code>exit</code></td>
+</tr>
+<tr>
+<td><code>export</code></td>
+<td>Export cart to HTML, native build (win linux linuxarm mac macintel), export sprites/map/... as a .png image or export sfx and music to .wav files.</td>
+<td><code> export [win linux linuxarm mac macintel html binary map tiles sprites mapimg screen sfx music help ] [bank=0 vbank=0 id=0 ]</code></td>
+</tr>
+<tr>
+<td><code>folder</code></td>
+<td>Open working directory in OS.</td>
+<td><code>folder</code></td>
+</tr>
+<tr>
+<td><code>help</code></td>
+<td>Show help info about commands/api/...</td>
+<td><code>help [ version welcome spec ram vram commands api keys buttons startup hotkeys terms license]</code></td>
+</tr>
+<tr>
+<td><code>import</code></td>
+<td>Import code/sprites/map/... from an external file. While importing images, colors are merged to the closest color of the palette.</td>
+<td><code> import [binary tiles sprites map code screen ] [bank=0 x=0 y=0 w=0 h=0 vbank=0 bpp=0 ]</code></td>
+</tr>
+<tr>
+<td><code>load</code></td>
+<td>Load cartridge from the local filesystem(there&#39;s no need to type the .tic extension). You can also load just the section (sprites, map, screen etc)from another cart.</td>
+<td><code>load [code tiles sprites map sfx music palette flags screen]</code></td>
+</tr>
+<tr>
+<td><code>menu</code></td>
+<td>Show menu where you can setup video, sound and input options.</td>
+<td><code>menu</code></td>
+</tr>
+<tr>
+<td><code>mkdir</code></td>
+<td>Make a directory.</td>
+<td><code>mkdir </code></td>
+</tr>
+<tr>
+<td><code>new</code></td>
+<td>Creates a new <code>Hello World</code> cartridge.</td>
+<td><code>new </code></td>
+</tr>
+<tr>
+<td><code>resume</code></td>
+<td>Resume last run cart / project. Reload game code first if given reload as an argument.</td>
+<td><code>resume [reload]</code></td>
+</tr>
+<tr>
+<td><code>run</code></td>
+<td>Run current cart / project (Hotkey: CTRL+R).</td>
+<td><code>run</code></td>
+</tr>
+<tr>
+<td><code>save</code></td>
+<td>Save cartridge to the local filesystem (Hotkey: CTRL+S), use .lua .rb .js .moon .yue .fnl .scm .nut .wren .wasmp .janet .py .ms .gravity cart extension to save it in text format (PRO feature). Use .png file extension to save it as a png cart.</td>
+<td><code>save </code></td>
+</tr>
+<tr>
+<td><code>surf</code></td>
+<td>Open carts browser.</td>
+<td><code>surf</code></td>
+</tr>
+</tbody></table>
+17:["$","section","console-commands",{"className":"docs-section","id":"doc-console-commands","children":[["$","h2",null,{"children":"Console commands"}],["$","div",null,{"className":"v0-cms-content docs-markdown","dangerouslySetInnerHTML":{"__html":"$20"}}]]}]
+21:T537b,<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>BDR(row)</code></td>
+<td>Allows you to execute code between the drawing of each fullscreen scanline, for example, to manipulate the palette.</td>
+</tr>
+<tr>
+<td><code>BOOT</code></td>
+<td>Startup function.</td>
+</tr>
+<tr>
+<td><code>MENU(index)</code></td>
+<td>Game Menu handler.</td>
+</tr>
+<tr>
+<td><code>SCN(row)</code></td>
+<td>Allows you to execute code between the drawing of each scanline, for example, to manipulate the palette.</td>
+</tr>
+<tr>
+<td><code>TIC()</code></td>
+<td>Main function. It&#39;s called at 60fps (60 times every second).</td>
+</tr>
+<tr>
+<td><code>btn(id) -&gt; pressed</code></td>
+<td>This function allows you to read the status of one of the buttons attached to TIC. The function returns true if the key with the supplied id is currently in the pressed state. It remains true for as long as the key is held down. If you want to test if a key was just pressed, use <code>btnp()</code> instead.</td>
+</tr>
+<tr>
+<td><code>btnp(id hold=-1 period=-1) -&gt; pressed</code></td>
+<td>This function allows you to read the status of one of TIC&#39;s buttons. It returns true only if the key has been pressed since the last frame. You can also use the optional hold and period parameters which allow you to check if a button is being held down. After the time specified by hold has elapsed, btnp will return true each time period is passed if the key is still down. For example, to re-examine the state of button <code>0</code> after 2 seconds and continue to check its state every 1/10th of a second, we can use <code>btnp(0, 120, 6)</code>. Since time is expressed in ticks and TIC runs at 60 frames per second, we use the value of 120 to wait 2 seconds and 6 ticks (ie 60/10) as the interval for re-checking.</td>
+</tr>
+<tr>
+<td><code>btnr(id) -&gt; released</code></td>
+<td>This function allows you to read the status of one of TIC&#39;s buttons. It returns true if the key has been released since the last frame.</td>
+</tr>
+<tr>
+<td><code>circ(x y radius color)</code></td>
+<td>This function draws a filled circle of the desired radius and color with its center at x, y. It uses the Bresenham algorithm.</td>
+</tr>
+<tr>
+<td><code>circb(x y radius color)</code></td>
+<td>Draws the circumference of a circle with its center at x, y using the radius and color requested. It uses the Bresenham algorithm.</td>
+</tr>
+<tr>
+<td><code>clip(x y width height) clip()</code></td>
+<td>This function limits drawing to a clipping region or <code>viewport</code> defined by x,y,w,h. Things drawn outside of this area will not be visible. Calling clip() with no parameters will reset the drawing area to the entire screen.</td>
+</tr>
+<tr>
+<td><code>cls(color=0)</code></td>
+<td>When called this function clear all the screen using the color passed as argument. If no parameter is passed first color (0) is used.</td>
+</tr>
+<tr>
+<td><code>elli(x y a b color)</code></td>
+<td>This function draws a filled ellipse of the desired a, b radiuses and color with its center at x, y. It uses the Bresenham algorithm.</td>
+</tr>
+<tr>
+<td><code>ellib(x y a b color)</code></td>
+<td>Draws an ellipse border with the desired radiuses a b and color with its center at x, y. It uses the Bresenham algorithm.</td>
+</tr>
+<tr>
+<td><code>exit()</code></td>
+<td>Interrupts program execution and returns to the console when the TIC function ends.</td>
+</tr>
+<tr>
+<td><code>fft(start_freq end_freq=-1)</code></td>
+<td>Retrieves a value from 1024 buckets that map to a region of audible frequencies. Each has value of roughly 0..1 based on the intensity of sound at that frequency at that time. If end_freq is not provided, a single value is returned for the start_freq. If end_freq is provided, a sum of all values in the range is returned.</td>
+</tr>
+<tr>
+<td><code>fftr(start_freq end_freq=-1)</code></td>
+<td>Retrieves a value from 1024 buckets that map to a region of audible frequencies. Returns raw magnitudes before amplification and peak normalization. If end_freq is not provided, a single value is returned. If end_freq is provided, a sum of all values in the range is returned.</td>
+</tr>
+<tr>
+<td><code>fftrs(start_freq end_freq=-1)</code></td>
+<td>Retrieves a value from 1024 buckets that map to a region of audible frequencies. Returns smoothed raw magnitudes before amplification and peak normalization. If end_freq is not provided, a single value is returned. If end_freq is provided, a sum of all values in the range is returned.</td>
+</tr>
+<tr>
+<td><code>ffts(start_freq end_freq=-1)</code></td>
+<td>Creates 1024 buckets that map to a region of audible frequencies and applies smoothing to it. Each returns a value of roughly 0..1 based on the intensity of sound at that frequency at that time. If end_freq is not provided, a single value is returned for the start_freq. If end_freq is provided, a sum of all values in the range is returned.</td>
+</tr>
+<tr>
+<td><code>fget(sprite_id flag) -&gt; bool</code></td>
+<td>Returns true if the specified flag of the sprite is set. See <code>fset()</code> for more details.</td>
+</tr>
+<tr>
+<td><code>font(text x y chromakey char_width char_height fixed=false scale=1 alt=false) -&gt; width</code></td>
+<td>Print string with font defined in foreground sprites. To simply print to the screen, check out <code>print()</code>. To print to the console, check out <code>trace()</code>.</td>
+</tr>
+<tr>
+<td><code>fset(sprite_id flag bool)</code></td>
+<td>Each sprite has eight flags which can be used to store information or signal different conditions. For example, flag 0 might indicate that the sprite is invisible, flag 6 might indicate that the flag should be draw scaled etc. See algo <code>fget()</code>.</td>
+</tr>
+<tr>
+<td><code>key(code=-1) -&gt; pressed</code></td>
+<td>The function returns true if the key denoted by keycode is pressed.</td>
+</tr>
+<tr>
+<td><code>keyp(code=-1 hold=-1 period=-1) -&gt; pressed</code></td>
+<td>The function returns true if the given key is pressed but wasn&#39;t pressed in the previous frame. Refer to <code>btnp()</code> for an explanation of the optional hold and period parameters.</td>
+</tr>
+<tr>
+<td><code>keyr(code=-1) -&gt; released</code></td>
+<td>The function returns true if the given key isn&#39;t pressed but was pressed in the previous frame.</td>
+</tr>
+<tr>
+<td><code>line(x0 y0 x1 y1 color)</code></td>
+<td>Draws a straight line from x0 y0 to x1 y1 in the specified color.</td>
+</tr>
+<tr>
+<td><code>map(x=0 y=0 w=30 h=17 sx=0 sy=0 colorkey=-1 scale=1 remap=nil)</code></td>
+<td>The map consists of cells of 8x8 pixels, each of which can be filled with a sprite using the map editor. The map can be up to 240 cells wide by 136 deep. This function will draw the desired area of the map to a specified screen position. For example, map(5,5,12,10,0,0) will draw a 12x10 section of the map, starting from map coordinates (5,5) to screen position (0,0). The map function&#39;s last parameter is a powerful callback function for changing how map cells (sprites) are drawn when map is called. It can be used to rotate, flip and replace sprites while the game is running. Unlike mset, which saves changes to the map, this special function can be used to create animated tiles or replace them completely. Some examples include changing sprites to open doorways, hiding sprites used to spawn objects in your game and even to emit the objects themselves. Remap callback behavior is binding specific. Lua, Fennel, Moon and Yue call remap(tile,x,y) and expect tile,flip,rotate as return values. JavaScript calls remap(tile,x,y) and accepts tile or [tile,flip,rotate]. Python (PocketPy) calls remap(x,y) and expects a tuple (tile,flip,rotate). Ruby (mruby) calls remap(tile,x,y) and accepts tile or [tile,flip,rotate]. Janet calls remap(tile,x,y) and accepts tile or an indexed collection with tile,flip,rotate. Scheme calls remap(tile,x,y) and expects a list with tile,flip,rotate. Squirrel calls remap(tile,x,y) and reads tile,flip,rotate from an indexed return object. Wren calls remap(tile,x,y) and accepts tile or [tile,flip,rotate]. WASM uses a low-level callback that updates the RemapResult structure in place. The tilemap is laid out sequentially in RAM - writing 1 to 0x08000 will cause tile(sprite) #1 to appear at top left when map() is called. To set the tile immediately below this we need to write to 0x08000 + 240, ie 0x080F0.</td>
+</tr>
+<tr>
+<td><code>memcpy(dest source size)</code></td>
+<td>This function allows you to copy a continuous block of TIC&#39;s 96K RAM from one address to another. Addresses are specified are in hexadecimal format, values are decimal.</td>
+</tr>
+<tr>
+<td><code>memset(dest value size)</code></td>
+<td>This function allows you to set a continuous block of any part of TIC&#39;s RAM to the same value. The address is specified in hexadecimal format, the value in decimal.</td>
+</tr>
+<tr>
+<td><code>mget(x y) -&gt; tile_id</code></td>
+<td>Gets the sprite id at the given x and y map coordinate.</td>
+</tr>
+<tr>
+<td><code>mouse() -&gt; x y left middle right scrollx scrolly</code></td>
+<td>This function returns the mouse coordinates and a boolean value for the state of each mouse button,with true indicating that a button is pressed.</td>
+</tr>
+<tr>
+<td><code>mset(x y tile_id)</code></td>
+<td>This function will change the tile at the specified map coordinates. By default, changes made are only kept while the current game is running. To make permanent changes to the map, see <code>sync()</code>. Related: <code>map()</code> <code>mget()</code> <code>sync()</code>.</td>
+</tr>
+<tr>
+<td><code>music(track=-1 frame=-1 row=-1 loop=true sustain=false tempo=-1 speed=-1)</code></td>
+<td>This function starts playing a track created in the Music Editor. Call without arguments to stop the music.</td>
+</tr>
+<tr>
+<td><code>paint(x y color bordercolor=-1)</code></td>
+<td>This function fills a contiguous area with a new color. If bordercolor is given fill will extend to color boundary.</td>
+</tr>
+<tr>
+<td><code>peek(addr bits=8) -&gt; value</code></td>
+<td>This function allows to read the memory from TIC. It&#39;s useful to access resources created with the integrated tools like sprite, maps, sounds, cartridges data? Never dream to sound a sprite? Address are in hexadecimal format but values are decimal. To write to a memory address, use <code>poke()</code>. <code>bits</code> allowed to be 1,2,4,8.</td>
+</tr>
+<tr>
+<td><code>peek1(addr) -&gt; value</code></td>
+<td>This function enables you to read single bit values from TIC&#39;s RAM. The address is often specified in hexadecimal format.</td>
+</tr>
+<tr>
+<td><code>peek2(addr) -&gt; value</code></td>
+<td>This function enables you to read two bits values from TIC&#39;s RAM. The address is often specified in hexadecimal format.</td>
+</tr>
+<tr>
+<td><code>peek4(addr) -&gt; value</code></td>
+<td>This function enables you to read values from TIC&#39;s RAM. See &#39;poke4()&#39; for detailed information on how nibble addressing compares with byte addressing.</td>
+</tr>
+<tr>
+<td><code>pix(x y color) pix(x y) -&gt; color</code></td>
+<td>This function can read or write pixel color values. When called with a color parameter, the pixel at the specified coordinates is set to that color. Calling the function without a color parameter returns the color at the specified position.</td>
+</tr>
+<tr>
+<td><code>pmem(index value) pmem(index) -&gt; value</code></td>
+<td>This function allows you to save and retrieve data in one of the 256 individual 32-bit slots available in the cartridge&#39;s persistent memory. This is useful for saving high-scores, level advancement or achievements. The data is stored as unsigned 32-bit integers (from 0 to 4294967295). Tips: - pmem depends on the cartridge hash (md5), so don&#39;t change your lua script if you want to keep the data. - Use <code>saveid:</code> with a personalized string in the header metadata to override the default MD5 calculation. This allows the user to update a cart without losing their saved data.</td>
+</tr>
+<tr>
+<td><code>poke(addr value bits=8)</code></td>
+<td>This function allows you to write a single byte to any address in TIC&#39;s RAM. The address should be specified in hexadecimal format, the value in decimal. <code>bits</code> allowed to be 1,2,4,8.</td>
+</tr>
+<tr>
+<td><code>poke1(addr value)</code></td>
+<td>This function allows you to write single bit values directly to RAM. The address is often specified in hexadecimal format.</td>
+</tr>
+<tr>
+<td><code>poke2(addr value)</code></td>
+<td>This function allows you to write two bits values directly to RAM.</td>
+</tr>
+<tr>
+<td><code>poke4(addr value)</code></td>
+<td>This function allows you to write directly to RAM. The address is often specified in hexadecimal format. For both peek4 and poke4 RAM is addressed in 4 bit segments (nibbles). Therefore, to access the RAM at byte address 0x4000 you would need to access both the 0x8000 and 0x8001 nibble addresses.</td>
+</tr>
+<tr>
+<td><code>print(text x=0 y=0 color=15 fixed=false scale=1 smallfont=false) -&gt; width</code></td>
+<td>This will simply print text to the screen using the font defined in config. When set to true, the fixed width option ensures that each character will be printed in a <code>box</code> of the same size, so the character <code>i</code> will occupy the same width as the character <code>w</code> for example. When fixed width is false, there will be a single space between each character. Tips: - To use a custom rastered font, check out <code>font()</code>. - To print to the console, check out <code>trace()</code>.</td>
+</tr>
+<tr>
+<td><code>rect(x y w h color)</code></td>
+<td>This function draws a filled rectangle of the desired size and color at the specified position. If you only need to draw the the border or outline (ie not filled) see <code>rectb()</code>.</td>
+</tr>
+<tr>
+<td><code>rectb(x y w h color)</code></td>
+<td>This function draws a one pixel thick rectangle border at the position requested. If you need to fill a rectangle, see <code>rect()</code> instead.</td>
+</tr>
+<tr>
+<td><code>reset()</code></td>
+<td>Resets the cartridge. To return to the console, see <code>exit()</code>.</td>
+</tr>
+<tr>
+<td><code>rrect(x y w h color radius=-1 exponent=2)</code></td>
+<td>This function draws a filled rounded rectangle of the desired size, color, and radius. If you only need to draw the the border or outline (ie not filled) see <code>rrectb()</code>.</td>
+</tr>
+<tr>
+<td><code>rrectb(x y w h color radius=-1 exponent=2)</code></td>
+<td>This function draws a one pixel thick rounded rectangle border at the position requested. If you need to fill the rounded rectangle, see <code>rrect()</code> instead.</td>
+</tr>
+<tr>
+<td><code>sfx(id note=-1 duration=-1 channel=0 volume=15 speed=0)</code></td>
+<td>This function will play the sound with <code>id</code> created in the sfx editor. Calling the function with id set to -1 will stop playing the channel. The note can be supplied as an integer between 0 and 95 (representing 8 octaves of 12 notes each) or as a string giving the note name and octave. For example, a note value of <code>14</code> will play the note <code>D</code> in the second octave. The same note could be specified by the string <code>D-2</code>. Note names consist of two characters, the note itself (in upper case) followed by <code>-</code> to represent the natural note or <code>#</code> to represent a sharp. There is no option to indicate flat values. The available note names are therefore: C-, C#, D-, D#, E-, F-, F#, G-, G#, A-, A#, B-. The <code>octave</code> is specified using a single digit in the range 0 to 8. The <code>duration</code> specifies how many ticks to play the sound for since TIC-80 runs at 60 frames per second, a value of 30 represents half a second. A value of -1 will play the sound continuously. The <code>channel</code> parameter indicates which of the four channels to use. Allowed values are 0 to 3. The <code>volume</code> can be between 0 and 15. The <code>speed</code> in the range -4 to 3 can be specified and means how many <code>ticks+1</code> to play each step, so speed==0 means 1 tick per step.</td>
+</tr>
+<tr>
+<td><code>spr(id x y colorkey=-1 scale=1 flip=0 rotate=0 w=1 h=1)</code></td>
+<td>Draws the sprite number index at the x and y coordinate. You can specify a colorkey in the palette which will be used as the transparent color or use a value of -1 for an opaque sprite. The sprite can be scaled up by a desired factor. For example, a scale factor of 2 means an 8x8 pixel sprite is drawn to a 16x16 area of the screen. You can flip the sprite where: - 0 = No Flip - 1 = Flip horizontally - 2 = Flip vertically - 3 = Flip both vertically and horizontally When you rotate the sprite, it&#39;s rotated clockwise in 90 steps: - 0 = No rotation - 1 = 90 rotation - 2 = 180 rotation - 3 = 270 rotation You can draw a composite sprite (consisting of a rectangular region of sprites from the sprite sheet) by specifying the <code>w</code> and <code>h</code> parameters (which default to 1).</td>
+</tr>
+<tr>
+<td><code>sync(mask=0 bank=0 tocart=false)</code></td>
+<td>The pro version of TIC-80 contains 8 memory banks. To switch between these banks, sync can be used to either load contents from a memory bank to runtime, or save contents from the active runtime to a bank. The function can only be called once per frame.If you have manipulated the runtime memory (e.g. using mset), you can reset the active state by calling sync(0,0,false). This resets the whole runtime memory to the contents of bank 0.Note that sync is not used to load code from banks; this is done automatically.</td>
+</tr>
+<tr>
+<td><code>time() -&gt; ticks</code></td>
+<td>This function returns the number of milliseconds elapsed since the cartridge began execution.</td>
+</tr>
+<tr>
+<td><code>trace(message color=15)</code></td>
+<td>This is a service function, useful for debugging your code. It prints the message parameter to the console in the (optional) color specified. Tips: - The Lua concatenator for strings is .. (two points). - Use console cls command to clear the output from trace.</td>
+</tr>
+<tr>
+<td><code>tri(x1 y1 x2 y2 x3 y3 color)</code></td>
+<td>This function draws a triangle filled with color, using the supplied vertices.</td>
+</tr>
+<tr>
+<td><code>trib(x1 y1 x2 y2 x3 y3 color)</code></td>
+<td>This function draws a triangle border with color.</td>
+</tr>
+<tr>
+<td><code>tstamp() -&gt; timestamp</code></td>
+<td>This function returns the number of seconds elapsed since January 1st, 1970.</td>
+</tr>
+<tr>
+<td><code>ttri(x1 y1 x2 y2 x3 y3 u1 v1 u2 v2 u3 v3 texsrc=0 chromakey=-1 z1=0 z2=0 z3=0)</code></td>
+<td>It renders a triangle filled with texture from image ram, map ram or vbank. Use in 3D. In particular, if the vertices have different 3D depth, you may see some distortion. These can be thought of as the window inside image ram (sprite sheet), map ram or another vbank. The sprite sheet or map is treated as a single large image, with U and V addressing its pixels directly, rather than by sprite ID. So for example the top left corner of sprite #2 would be located at u=16, v=0.</td>
+</tr>
+<tr>
+<td><code>vbank(bank) -&gt; prev vbank() -&gt; prev</code></td>
+<td>VRAM contains 2x16K memory chips, use vbank(0) or vbank(1) to switch between them.</td>
+</tr>
+<tr>
+<td><code>vqt(bin)</code></td>
+<td>Get Variable-Q Transform magnitude for a specific frequency bin. VQT provides 120 bins (0-119) with logarithmic frequency spacing for musical analysis. Bin frequency is 19.445 * 2^(bin/12) Hz; bin 0 is D#0/Eb0. Returns a value roughly 0..1 based on the intensity at that frequency.</td>
+</tr>
+<tr>
+<td><code>vqtr(bin)</code></td>
+<td>Get raw (non-normalized) Variable-Q Transform magnitude for a specific frequency bin. VQT provides 120 bins (0-119) with logarithmic frequency spacing for musical analysis. Bin frequency is 19.445 * 2^(bin/12) Hz; bin 0 is D#0/Eb0. Returns raw magnitude without peak normalization.</td>
+</tr>
+<tr>
+<td><code>vqtrs(bin)</code></td>
+<td>Get raw smoothed Variable-Q Transform magnitude for a specific frequency bin. VQT provides 120 bins (0-119) with logarithmic frequency spacing for musical analysis. Bin frequency is 19.445 * 2^(bin/12) Hz; bin 0 is D#0/Eb0. Returns raw smoothed magnitude without peak normalization.</td>
+</tr>
+<tr>
+<td><code>vqtrsw(bin)</code></td>
+<td>Get raw smoothed whitened VQT magnitude for a bin. Smoothed, without peak auto-gain control.</td>
+</tr>
+<tr>
+<td><code>vqtrw(bin)</code></td>
+<td>Get raw (non-normalized) whitened VQT magnitude for a bin. Whitened but without peak auto-gain control.</td>
+</tr>
+<tr>
+<td><code>vqts(bin)</code></td>
+<td>Get smoothed Variable-Q Transform magnitude for a specific frequency bin. VQT provides 120 bins (0-119) with logarithmic frequency spacing for musical analysis. Bin frequency is 19.445 * 2^(bin/12) Hz; bin 0 is D#0/Eb0. Returns a smoothed value roughly 0..1 based on the intensity at that frequency.</td>
+</tr>
+<tr>
+<td><code>vqtsw(bin)</code></td>
+<td>Get smoothed, peak-normalized whitened VQT magnitude for a bin. Useful for visuals with stable dynamics.</td>
+</tr>
+<tr>
+<td><code>vqtw(bin)</code></td>
+<td>Get peak-normalized whitened VQT magnitude for a bin. Whitening evens out the spectral envelope so notes stand out. Bin mapping: 0-119 (10 octaves × 12 notes).</td>
+</tr>
+</tbody></table>
+18:["$","section","api-functions",{"className":"docs-section","id":"doc-api-functions","children":[["$","h2",null,{"children":"API functions"}],["$","div",null,{"className":"v0-cms-content docs-markdown","dangerouslySetInnerHTML":{"__html":"$21"}}]]}]
+19:["$","section","button-ids",{"className":"docs-section","id":"doc-button-ids","children":[["$","h2",null,{"children":"Button IDs"}],["$","div",null,{"className":"v0-cms-content docs-markdown","dangerouslySetInnerHTML":{"__html":"<table>\n<thead>\n<tr>\n<th>ACTION</th>\n<th>P1</th>\n<th>P2</th>\n<th>P3</th>\n<th>P4</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>UP</td>\n<td>0</td>\n<td>8</td>\n<td>16</td>\n<td>24</td>\n</tr>\n<tr>\n<td>DOWN</td>\n<td>1</td>\n<td>9</td>\n<td>17</td>\n<td>25</td>\n</tr>\n<tr>\n<td>LEFT</td>\n<td>2</td>\n<td>10</td>\n<td>18</td>\n<td>26</td>\n</tr>\n<tr>\n<td>RIGHT</td>\n<td>3</td>\n<td>11</td>\n<td>19</td>\n<td>27</td>\n</tr>\n<tr>\n<td>A</td>\n<td>4</td>\n<td>12</td>\n<td>20</td>\n<td>28</td>\n</tr>\n<tr>\n<td>B</td>\n<td>5</td>\n<td>13</td>\n<td>21</td>\n<td>29</td>\n</tr>\n<tr>\n<td>X</td>\n<td>6</td>\n<td>14</td>\n<td>22</td>\n<td>30</td>\n</tr>\n<tr>\n<td>Y</td>\n<td>7</td>\n<td>15</td>\n<td>23</td>\n<td>31</td>\n</tr>\n</tbody></table>\n"}}]]}]
+22:Tbcd,<table>
+<thead>
+<tr>
+<th>CODE</th>
+<th>KEY</th>
+<th>CODE</th>
+<th>KEY</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>A</td>
+<td>48</td>
+<td>SPACE</td>
+</tr>
+<tr>
+<td>2</td>
+<td>B</td>
+<td>49</td>
+<td>TAB</td>
+</tr>
+<tr>
+<td>3</td>
+<td>C</td>
+<td>50</td>
+<td>RETURN</td>
+</tr>
+<tr>
+<td>4</td>
+<td>D</td>
+<td>51</td>
+<td>BACKSPACE</td>
+</tr>
+<tr>
+<td>5</td>
+<td>E</td>
+<td>52</td>
+<td>DELETE</td>
+</tr>
+<tr>
+<td>6</td>
+<td>F</td>
+<td>53</td>
+<td>INSERT</td>
+</tr>
+<tr>
+<td>7</td>
+<td>G</td>
+<td>54</td>
+<td>PAGEUP</td>
+</tr>
+<tr>
+<td>8</td>
+<td>H</td>
+<td>55</td>
+<td>PAGEDOWN</td>
+</tr>
+<tr>
+<td>9</td>
+<td>I</td>
+<td>56</td>
+<td>HOME</td>
+</tr>
+<tr>
+<td>10</td>
+<td>J</td>
+<td>57</td>
+<td>END</td>
+</tr>
+<tr>
+<td>11</td>
+<td>K</td>
+<td>58</td>
+<td>UP</td>
+</tr>
+<tr>
+<td>12</td>
+<td>L</td>
+<td>59</td>
+<td>DOWN</td>
+</tr>
+<tr>
+<td>13</td>
+<td>M</td>
+<td>60</td>
+<td>LEFT</td>
+</tr>
+<tr>
+<td>14</td>
+<td>N</td>
+<td>61</td>
+<td>RIGHT</td>
+</tr>
+<tr>
+<td>15</td>
+<td>O</td>
+<td>62</td>
+<td>CAPSLOCK</td>
+</tr>
+<tr>
+<td>16</td>
+<td>P</td>
+<td>63</td>
+<td>CTRL</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Q</td>
+<td>64</td>
+<td>SHIFT</td>
+</tr>
+<tr>
+<td>18</td>
+<td>R</td>
+<td>65</td>
+<td>ALT</td>
+</tr>
+<tr>
+<td>19</td>
+<td>S</td>
+<td>66</td>
+<td>ESC</td>
+</tr>
+<tr>
+<td>20</td>
+<td>T</td>
+<td>67</td>
+<td>F1</td>
+</tr>
+<tr>
+<td>21</td>
+<td>U</td>
+<td>68</td>
+<td>F2</td>
+</tr>
+<tr>
+<td>22</td>
+<td>V</td>
+<td>69</td>
+<td>F3</td>
+</tr>
+<tr>
+<td>23</td>
+<td>W</td>
+<td>70</td>
+<td>F4</td>
+</tr>
+<tr>
+<td>24</td>
+<td>X</td>
+<td>71</td>
+<td>F5</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Y</td>
+<td>72</td>
+<td>F6</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Z</td>
+<td>73</td>
+<td>F7</td>
+</tr>
+<tr>
+<td>27</td>
+<td>0</td>
+<td>74</td>
+<td>F8</td>
+</tr>
+<tr>
+<td>28</td>
+<td>1</td>
+<td>75</td>
+<td>F9</td>
+</tr>
+<tr>
+<td>29</td>
+<td>2</td>
+<td>76</td>
+<td>F10</td>
+</tr>
+<tr>
+<td>30</td>
+<td>3</td>
+<td>77</td>
+<td>F11</td>
+</tr>
+<tr>
+<td>31</td>
+<td>4</td>
+<td>78</td>
+<td>F12</td>
+</tr>
+<tr>
+<td>32</td>
+<td>5</td>
+<td>79</td>
+<td>NUM0</td>
+</tr>
+<tr>
+<td>33</td>
+<td>6</td>
+<td>80</td>
+<td>NUM1</td>
+</tr>
+<tr>
+<td>34</td>
+<td>7</td>
+<td>81</td>
+<td>NUM2</td>
+</tr>
+<tr>
+<td>35</td>
+<td>8</td>
+<td>82</td>
+<td>NUM3</td>
+</tr>
+<tr>
+<td>36</td>
+<td>9</td>
+<td>83</td>
+<td>NUM4</td>
+</tr>
+<tr>
+<td>37</td>
+<td>MINUS</td>
+<td>84</td>
+<td>NUM5</td>
+</tr>
+<tr>
+<td>38</td>
+<td>EQUALS</td>
+<td>85</td>
+<td>NUM6</td>
+</tr>
+<tr>
+<td>39</td>
+<td>LEFTBRACKET</td>
+<td>86</td>
+<td>NUM7</td>
+</tr>
+<tr>
+<td>40</td>
+<td>RIGHTBRACKT</td>
+<td>87</td>
+<td>NUM8</td>
+</tr>
+<tr>
+<td>41</td>
+<td>BACKSLASH</td>
+<td>88</td>
+<td>NUM9</td>
+</tr>
+<tr>
+<td>42</td>
+<td>SEMICOLON</td>
+<td>89</td>
+<td>NUMPLUS</td>
+</tr>
+<tr>
+<td>43</td>
+<td>APOSTROPHE</td>
+<td>90</td>
+<td>NUMMINUS</td>
+</tr>
+<tr>
+<td>44</td>
+<td>GRAVE</td>
+<td>91</td>
+<td>NUMMULTIPLY</td>
+</tr>
+<tr>
+<td>45</td>
+<td>COMMA</td>
+<td>92</td>
+<td>NUMDIVIDE</td>
+</tr>
+<tr>
+<td>46</td>
+<td>PERIOD</td>
+<td>93</td>
+<td>NUMENTER</td>
+</tr>
+<tr>
+<td>47</td>
+<td>SLASH</td>
+<td>94</td>
+<td>NUMPERIOD</td>
+</tr>
+</tbody></table>
+1a:["$","section","key-ids",{"className":"docs-section","id":"doc-key-ids","children":[["$","h2",null,{"children":"Key IDs"}],["$","div",null,{"className":"v0-cms-content docs-markdown","dangerouslySetInnerHTML":{"__html":"$22"}}]]}]
+1b:["$","section","startup-options",{"className":"docs-section","id":"doc-startup-options","children":[["$","h2",null,{"children":"Startup options"}],["$","div",null,{"className":"v0-cms-content docs-markdown","dangerouslySetInnerHTML":{"__html":"<table>\n<thead>\n<tr>\n<th>Option</th>\n<th>Description</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><code>--skip</code></td>\n<td>skip startup animation</td>\n</tr>\n<tr>\n<td><code>--volume= </code></td>\n<td>global volume value [0-15]</td>\n</tr>\n<tr>\n<td><code>--cli</code></td>\n<td>console only output</td>\n</tr>\n<tr>\n<td><code>--fullscreen</code></td>\n<td>enable fullscreen mode</td>\n</tr>\n<tr>\n<td><code>--vsync</code></td>\n<td>enable VSYNC</td>\n</tr>\n<tr>\n<td><code>--soft</code></td>\n<td>use software rendering</td>\n</tr>\n<tr>\n<td><code>--fs= </code></td>\n<td>path to the file system folder</td>\n</tr>\n<tr>\n<td><code>--scale= </code></td>\n<td>main window scale</td>\n</tr>\n<tr>\n<td><code>--cmd= </code></td>\n<td>run commands in the console</td>\n</tr>\n<tr>\n<td><code>--keepcmd</code></td>\n<td>re-execute commands on every run</td>\n</tr>\n<tr>\n<td><code>--version</code></td>\n<td>print program version</td>\n</tr>\n<tr>\n<td><code>--crt</code></td>\n<td>enable CRT monitor effect</td>\n</tr>\n</tbody></table>\n"}}]]}]
+23:T1d26,<h3>General</h3>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>CTRL+R/ENTER</code></td>
+<td>Run current project.</td>
+</tr>
+<tr>
+<td><code>CTRL+S</code></td>
+<td>Save cart.</td>
+</tr>
+<tr>
+<td><code>CTRL+X/C/V</code></td>
+<td>Cut/copy/paste in the editors.</td>
+</tr>
+<tr>
+<td><code>CTRL+Z/Y</code></td>
+<td>Undo/redo changes in the editors.</td>
+</tr>
+<tr>
+<td><code>F6</code></td>
+<td>Toggle CRT filter.</td>
+</tr>
+<tr>
+<td><code>F7</code></td>
+<td>Assign cover image while in game.</td>
+</tr>
+<tr>
+<td><code>F8</code></td>
+<td>Take a screenshot.</td>
+</tr>
+<tr>
+<td><code>F9</code></td>
+<td>Start/stop GIF video recording.</td>
+</tr>
+<tr>
+<td><code>F10</code></td>
+<td>Focus the menu bar.</td>
+</tr>
+<tr>
+<td><code>F11/ALT+ENTER</code></td>
+<td>Fullscreen/window mode.</td>
+</tr>
+<tr>
+<td><code>CTRL+Q</code></td>
+<td>Quit the application.</td>
+</tr>
+</tbody></table>
+<h3>Navigation</h3>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>ESC</code></td>
+<td>Switch console/editor or open menu while in game.</td>
+</tr>
+<tr>
+<td><code>ESC+F1</code></td>
+<td>Switch to code editor while in game.</td>
+</tr>
+<tr>
+<td><code>ALT+~</code></td>
+<td>Show console.</td>
+</tr>
+<tr>
+<td><code>ALT+1/F1</code></td>
+<td>Show code editor.</td>
+</tr>
+<tr>
+<td><code>ALT+2/F2</code></td>
+<td>Show sprite editor.</td>
+</tr>
+<tr>
+<td><code>ALT+3/F3</code></td>
+<td>Show map editor.</td>
+</tr>
+<tr>
+<td><code>ALT+4/F4</code></td>
+<td>Show sfx editor.</td>
+</tr>
+<tr>
+<td><code>ALT+5/F5</code></td>
+<td>Show music editor.</td>
+</tr>
+<tr>
+<td><code>CTRL+PGUP/PGDOWN</code></td>
+<td>Switch to previous/next editor mode.</td>
+</tr>
+</tbody></table>
+<h3>Code Editor</h3>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>CTRL+F</code></td>
+<td>Find.</td>
+</tr>
+<tr>
+<td><code>CTRL+G</code></td>
+<td>Go to line.</td>
+</tr>
+<tr>
+<td><code>CTRL+P/N</code></td>
+<td>Move to previous/next line.</td>
+</tr>
+<tr>
+<td><code>ALT/CTRL+LEFT</code></td>
+<td>Move to previous word.</td>
+</tr>
+<tr>
+<td><code>ALT/CTRL+RIGHT</code></td>
+<td>Move to next word.</td>
+</tr>
+<tr>
+<td><code>ALT/CTRL+BACKSPACE</code></td>
+<td>Delete previous word.</td>
+</tr>
+<tr>
+<td><code>ALT/CTRL+DELETE</code></td>
+<td>Delete next word.</td>
+</tr>
+<tr>
+<td><code>CTRL+K</code></td>
+<td>Delete end of line.</td>
+</tr>
+<tr>
+<td><code>CTRL+D</code></td>
+<td>Duplicate current line.</td>
+</tr>
+<tr>
+<td><code>CTRL+J</code></td>
+<td>Newline.</td>
+</tr>
+<tr>
+<td><code>CTRL+A</code></td>
+<td>Select all.</td>
+</tr>
+<tr>
+<td><code>CTRL+F1</code></td>
+<td>Bookmark current line.</td>
+</tr>
+<tr>
+<td><code>F1</code></td>
+<td>Move to next bookmark.</td>
+</tr>
+<tr>
+<td><code>CTRL+B</code></td>
+<td>Show bookmark list.</td>
+</tr>
+<tr>
+<td><code>CTRL+O</code></td>
+<td>Show code outline and navigate functions.</td>
+</tr>
+<tr>
+<td><code>CTRL+TAB</code></td>
+<td>Indent line.</td>
+</tr>
+<tr>
+<td><code>CTRL+SHIFT+TAB</code></td>
+<td>Unindent line.</td>
+</tr>
+<tr>
+<td><code>CTRL+/</code></td>
+<td>Comment/Uncomment line.</td>
+</tr>
+<tr>
+<td><code>RIGHT CLICK</code></td>
+<td>Drag.</td>
+</tr>
+<tr>
+<td><code>SCROLL WHEEL</code></td>
+<td>Vertical scrolling.</td>
+</tr>
+<tr>
+<td><code>SHIFT+SCROLL WHEEL</code></td>
+<td>Horizontal scrolling.</td>
+</tr>
+<tr>
+<td><code>CTRL+L</code></td>
+<td>Center screen on cursor.</td>
+</tr>
+</tbody></table>
+<h3>Sprite Editor</h3>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>TAB</code></td>
+<td>Switch tiles/sprites.</td>
+</tr>
+<tr>
+<td><code>CTRL+LEFT/RIGHT</code></td>
+<td>Switch sheet page.</td>
+</tr>
+<tr>
+<td><code>[]</code></td>
+<td>Choose previous/next palette color.</td>
+</tr>
+<tr>
+<td><code>-/=</code></td>
+<td>Change brush size.</td>
+</tr>
+<tr>
+<td><code>SCROLL</code></td>
+<td>Canvas zoom.</td>
+</tr>
+<tr>
+<td><code>1</code></td>
+<td>Select brush.</td>
+</tr>
+<tr>
+<td><code>2</code></td>
+<td>Select color picker.</td>
+</tr>
+<tr>
+<td><code>3</code></td>
+<td>Select selection tool.</td>
+</tr>
+<tr>
+<td><code>4</code></td>
+<td>Select filling tool.</td>
+</tr>
+<tr>
+<td><code>5</code></td>
+<td>Flip horizontally.</td>
+</tr>
+<tr>
+<td><code>6</code></td>
+<td>Flip vertically.</td>
+</tr>
+<tr>
+<td><code>7</code></td>
+<td>Rotate.</td>
+</tr>
+<tr>
+<td><code>8/DELETE</code></td>
+<td>Erase.</td>
+</tr>
+</tbody></table>
+<h3>Map Editor</h3>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>SHIFT</code></td>
+<td>Show tilesheet.</td>
+</tr>
+<tr>
+<td><code>CTRL+CLICK</code></td>
+<td>Replace all identical tiles (when the Fill tool [4] is selected).</td>
+</tr>
+<tr>
+<td>```</td>
+<td>Show/hide grid.</td>
+</tr>
+<tr>
+<td><code>TAB/SCROLL</code></td>
+<td>Switch to full world map.</td>
+</tr>
+<tr>
+<td><code>1</code></td>
+<td>Select draw.</td>
+</tr>
+<tr>
+<td><code>2</code></td>
+<td>Select drag map.</td>
+</tr>
+<tr>
+<td><code>3</code></td>
+<td>Select selection tool.</td>
+</tr>
+<tr>
+<td><code>4</code></td>
+<td>Select filling tool.</td>
+</tr>
+</tbody></table>
+<h3>SFX Editor</h3>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>SPACE</code></td>
+<td>Play last played note.</td>
+</tr>
+<tr>
+<td><code>Z,X,C,V,B,N,M</code></td>
+<td>Play notes corresponding to one octave (bottom row of QWERTY layout).</td>
+</tr>
+<tr>
+<td><code>S,D,G,H,J</code></td>
+<td>Play notes corresponding to sharps and flats (home row of QWERTY layout).</td>
+</tr>
+</tbody></table>
+<h3>Music Editor</h3>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>SHIFT+ENTER</code></td>
+<td>Play pattern from cursor position in the music editor.</td>
+</tr>
+<tr>
+<td><code>ENTER</code></td>
+<td>Play frame.</td>
+</tr>
+<tr>
+<td><code>SPACE</code></td>
+<td>Play track.</td>
+</tr>
+<tr>
+<td><code>SHIFT+SPACE</code></td>
+<td>Reset track.</td>
+</tr>
+<tr>
+<td><code>CTRL+F</code></td>
+<td>Follow.</td>
+</tr>
+<tr>
+<td><code>Z,X,C,V,B,N,M</code></td>
+<td>Play notes corresponding to one octave (bottom row of QWERTY layout) in tracker mode.</td>
+</tr>
+<tr>
+<td><code>S,D,G,H,J</code></td>
+<td>Play notes corresponding to sharps and flats (home row of QWERTY layout) in tracker mode.</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Insert note break (or &#39;stop&#39;).</td>
+</tr>
+<tr>
+<td><code>DELETE</code></td>
+<td>Delete selection / selected row.</td>
+</tr>
+<tr>
+<td><code>BACKSPACE</code></td>
+<td>Delete the row above.</td>
+</tr>
+<tr>
+<td><code>INSERT</code></td>
+<td>Insert rows below.</td>
+</tr>
+<tr>
+<td><code>CTRL+F1</code></td>
+<td>Decrease notes by Semitone.</td>
+</tr>
+<tr>
+<td><code>CTRL+F2</code></td>
+<td>Increase notes by Semitone.</td>
+</tr>
+<tr>
+<td><code>CTRL+F3</code></td>
+<td>Decrease octaves.</td>
+</tr>
+<tr>
+<td><code>CTRL+F4</code></td>
+<td>Increase octaves.</td>
+</tr>
+<tr>
+<td><code>CTRL+RIGHT</code></td>
+<td>Jump forward one frame.</td>
+</tr>
+<tr>
+<td><code>CTRL+LEFT</code></td>
+<td>Jump backward one frame.</td>
+</tr>
+<tr>
+<td><code>TAB</code></td>
+<td>Go to next channel.</td>
+</tr>
+<tr>
+<td><code>SHIFT+TAB</code></td>
+<td>Go to previous channel.</td>
+</tr>
+<tr>
+<td><code>+</code></td>
+<td>Next pattern.</td>
+</tr>
+<tr>
+<td><code>-</code></td>
+<td>Previous pattern.</td>
+</tr>
+<tr>
+<td><code>CTRL+UP</code></td>
+<td>Next instrument.</td>
+</tr>
+<tr>
+<td><code>CTRL+DOWN</code></td>
+<td>Previous instrument.</td>
+</tr>
+<tr>
+<td><code>F5</code></td>
+<td>Switch piano/tracker mode.</td>
+</tr>
+</tbody></table>
+1c:["$","section","hotkeys",{"className":"docs-section","id":"doc-hotkeys","children":[["$","h2",null,{"children":"Hotkeys"}],["$","div",null,{"className":"v0-cms-content docs-markdown","dangerouslySetInnerHTML":{"__html":"$23"}}]]}]
+1d:["$","section","terms-of-use",{"className":"docs-section","id":"doc-terms-of-use","children":[["$","h2",null,{"children":"Terms of Use"}],["$","div",null,{"className":"v0-cms-content docs-markdown","dangerouslySetInnerHTML":{"__html":"<ul>\n<li>All cartridges posted on the <a href=\"https://tic80.com\">https://tic80.com</a> website are the property of their authors.</li>\n<li>Do not redistribute the cartridge without permission, directly from the author.</li>\n<li>By uploading cartridges to the site, you grant Nesbox the right to freely use and distribute them. All other rights by default remain with the author.</li>\n<li>Do not post material that violates copyright, obscenity or any other laws.</li>\n<li>Nesbox reserves the right to remove or filter any material without prior notice.</li>\n</ul>\n"}}]]}]
+1e:["$","section","privacy-policy",{"className":"docs-section","id":"doc-privacy-policy","children":[["$","h2",null,{"children":"Privacy Policy"}],["$","div",null,{"className":"v0-cms-content docs-markdown","dangerouslySetInnerHTML":{"__html":"<p>We store only the user&#39;s email and password in encrypted form and will not transfer any personal information to third parties without explicit permission.</p>\n"}}]]}]
+1f:["$","section","mit-license",{"className":"docs-section","id":"doc-mit-license","children":[["$","h2",null,{"children":"MIT License"}],["$","div",null,{"className":"v0-cms-content docs-markdown","dangerouslySetInnerHTML":{"__html":"<p>Copyright (c) 2017-2026 Vadim Grigoruk @nesbox // <a href=\"mailto:grigoruk@gmail.com\">grigoruk@gmail.com</a></p>\n<p>(C) 2026 Nesbox</p>\n"}}]]}]
