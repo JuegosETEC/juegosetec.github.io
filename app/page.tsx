@@ -1,6 +1,9 @@
-import { Tic80Guide } from '@/components/tic80-guide'
-import screen from '@/data/editor-graficos.json'
+import { GameGallery } from "@/components/game-gallery"
 
-export default function Page() {
-  return <Tic80Guide screen={screen} />
+export default function Home() {
+  return (
+    <main className="min-h-screen">
+      <GameGallery />
+    </main>
+  )
 }
